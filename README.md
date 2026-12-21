@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Grok 👋
 
-<!--
-**Grokon/Grokon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer based in Latvia. I work on Linux infrastructure, automation, containers, and monitoring.
 
-Here are some ideas to get you started:
+## Areas I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Infrastructure automation with Ansible and Terraform
+- Container tooling with Docker
+- Monitoring and observability with Prometheus ecosystem tools
+
+## Selected projects
+
+- [Ansible role for Docker](https://github.com/Grokon/ansible-role-docker)
+- [Terraform module for DigitalOcean](https://github.com/Grokon/terraform-digitalocean-module)
+- [Ansible role for node_exporter](https://github.com/Grokon/ansible-role-node_exporter)
+- [Ansible role for Promtail](https://github.com/Grokon/ansible-role-promtail)
+
+[Browse all my repositories](https://github.com/Grokon?tab=repositories)
