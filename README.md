@@ -15,4 +15,8 @@ DevOps engineer based in Latvia. I work on Linux infrastructure, automation, con
 - [Ansible role for node_exporter](https://github.com/Grokon/ansible-role-node_exporter)
 - [Ansible role for Promtail](https://github.com/Grokon/ansible-role-promtail)
 
+## Support
+
+- [Ko-fi](https://ko-fi.com/ongrok)
+
 [Browse all my repositories](https://github.com/Grokon?tab=repositories)
