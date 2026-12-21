@@ -17,6 +17,6 @@ DevOps engineer based in Latvia. I work on Linux infrastructure, automation, con
 
 ## Support
 
-[![Buy Me a Coffee at ko-fi.com](https://storage.ko-fi.com/cdn/kofi6.png?v=6)](https://ko-fi.com/Q4D82CTRFA)
+<a href="https://ko-fi.com/Q4D82CTRFA"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a>
 
 [Browse all my repositories](https://github.com/Grokon?tab=repositories)
