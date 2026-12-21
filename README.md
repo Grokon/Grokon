@@ -34,7 +34,6 @@ I write and maintain small, single-purpose Ansible roles and Terraform modules f
 | [terraform-digitalocean-module](https://github.com/Grokon/terraform-digitalocean-module) | DigitalOcean droplets and related resources as code |
 | [ansible-role-node_exporter](https://github.com/Grokon/ansible-role-node_exporter) | Deploys node_exporter for Prometheus |
 | [ansible-role-promtail](https://github.com/Grokon/ansible-role-promtail) | Ships logs to Loki with promtail |
-| [ansible-role-csf](https://github.com/Grokon/ansible-role-csf) | ConfigServer Firewall on Debian |
 | [dotfiles](https://github.com/Grokon/dotfiles) | Shell setup I carry between machines |
 
 ### Toolbox
